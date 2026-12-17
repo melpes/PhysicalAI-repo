@@ -1,0 +1,1297 @@
+{
+  "simulation": {
+    "id": "Simulation_01",
+    "metadata": {
+      "creator": null,
+      "created_date": "2026-12-11",
+      "modified_date": null,
+      "version": "1.0.0",
+      "change_reason": "Reference instance written by hand for the Simulation template",
+      "change_log": [],
+      "change_trigger": [],
+      "up_axis": null,
+      "front_axis": null,
+      "handedness": null
+    },
+    "scope": {
+      "level": "Cell"
+    },
+    "placements": [
+      {
+        "unit_code": "Robot_01",
+        "zone": null,
+        "relative_to": "World",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "unit_code": "Transport_01",
+        "zone": null,
+        "relative_to": "World",
+        "position": [
+          2.0,
+          2.0,
+          0.0
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "tools": []
+  },
+  "layout": {
+    "id": "Layout_01",
+    "metadata": {
+      "creator": null,
+      "created_date": "2026-12-11",
+      "modified_date": null,
+      "version": "1.0.0",
+      "change_reason": "Reference instance written by hand for the Layout template",
+      "change_log": [],
+      "change_trigger": [],
+      "up_axis": "+Z",
+      "front_axis": "+X",
+      "handedness": "Right"
+    },
+    "reference_point": "Centre of the top surface of the floor",
+    "structures": [
+      {
+        "id": "Floor_01",
+        "category": "Floor",
+        "type": "Box",
+        "size": [
+          6.0,
+          6.0,
+          0.2
+        ],
+        "relative_to": "World",
+        "position": [
+          0.0,
+          0.0,
+          -0.1
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "zones": [],
+    "aisles": []
+  },
+  "resource": {
+    "Robot": [
+      "Robot_01"
+    ],
+    "Transport": [
+      "Transport_01"
+    ]
+  },
+  "units": {
+    "Robot_01": {
+      "id": "Robot_01",
+      "category": "Robot",
+      "manufacturer": "ABB",
+      "model": "IRB 4600-40/2.55",
+      "role": null,
+      "reference_point": "Centre of axis 1 on the mounting surface",
+      "mounting_type": "Fixed",
+      "base_link": "Base",
+      "weight": 465.0,
+      "mount": {
+        "type": "Fixed",
+        "mounted_on": [
+          [
+            "Submodel",
+            "https://www.smart-factory.kr/ids/sm/Layout_01/Layout"
+          ],
+          [
+            "SubmodelElementList",
+            "Structures"
+          ],
+          [
+            "SubmodelElementCollection",
+            "0"
+          ]
+        ],
+        "max_velocity": null,
+        "effective_region": []
+      },
+      "bounding_box": null,
+      "visuals": [
+        {
+          "id": "Base_Visual",
+          "link": "Base",
+          "type": "Box",
+          "size": [
+            0.676,
+            0.514,
+            0.213
+          ],
+          "position": [
+            -0.063,
+            0.0,
+            0.1065
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.3,
+            0.3,
+            0.3,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        },
+        {
+          "id": "Link1_Visual",
+          "link": "Link1",
+          "type": "Box",
+          "size": [
+            0.622,
+            0.542,
+            0.552
+          ],
+          "position": [
+            0.047,
+            0.049,
+            0.43
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.95,
+            0.45,
+            0.05,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        },
+        {
+          "id": "Link2_Visual",
+          "link": "Link2",
+          "type": "Box",
+          "size": [
+            0.28,
+            0.258,
+            1.337
+          ],
+          "position": [
+            0.0,
+            -0.184,
+            0.5285
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.95,
+            0.45,
+            0.05,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        },
+        {
+          "id": "Link3_Visual",
+          "link": "Link3",
+          "type": "Box",
+          "size": [
+            0.534,
+            0.398,
+            0.475
+          ],
+          "position": [
+            0.086,
+            0.05,
+            0.0945
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.95,
+            0.45,
+            0.05,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        },
+        {
+          "id": "Link4_Visual",
+          "link": "Link4",
+          "type": "Box",
+          "size": [
+            1.041,
+            0.228,
+            0.196
+          ],
+          "position": [
+            0.8515,
+            0.003,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.95,
+            0.45,
+            0.05,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        },
+        {
+          "id": "Link5_Visual",
+          "link": "Link5",
+          "type": "Box",
+          "size": [
+            0.16,
+            0.131,
+            0.16
+          ],
+          "position": [
+            0.0,
+            -0.0015,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.3,
+            0.3,
+            0.3,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        },
+        {
+          "id": "Link6_Visual",
+          "link": "Link6",
+          "type": "Box",
+          "size": [
+            0.07,
+            0.126,
+            0.126
+          ],
+          "position": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": [
+            0.3,
+            0.3,
+            0.3,
+            1.0
+          ],
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "ABB IRB4600_40kg-255 STEP rev05/rev04, link bounding boxes at home pose"
+            }
+          }
+        }
+      ],
+      "joints": [
+        {
+          "id": "J1",
+          "type": "Revolute",
+          "parent": "Base",
+          "child": "Link1",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lower": -180.0,
+          "upper": 180.0,
+          "effective_lower": -180.0,
+          "effective_upper": 180.0,
+          "velocity": 175.0,
+          "provenance": {
+            "Pose": {
+              "origin": "Mapped",
+              "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+            }
+          }
+        },
+        {
+          "id": "J2",
+          "type": "Revolute",
+          "parent": "Link1",
+          "child": "Link2",
+          "position": [
+            0.175,
+            0.0,
+            0.495
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lower": -90.0,
+          "upper": 150.0,
+          "effective_lower": -90.0,
+          "effective_upper": 150.0,
+          "velocity": 175.0,
+          "provenance": {
+            "Pose": {
+              "origin": "Mapped",
+              "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+            }
+          }
+        },
+        {
+          "id": "J3",
+          "type": "Revolute",
+          "parent": "Link2",
+          "child": "Link3",
+          "position": [
+            0.0,
+            0.0,
+            1.095
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lower": -180.0,
+          "upper": 75.0,
+          "effective_lower": -180.0,
+          "effective_upper": 75.0,
+          "velocity": 175.0,
+          "provenance": {
+            "Pose": {
+              "origin": "Mapped",
+              "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+            }
+          }
+        },
+        {
+          "id": "J4",
+          "type": "Revolute",
+          "parent": "Link3",
+          "child": "Link4",
+          "position": [
+            0.0,
+            0.0,
+            0.175
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lower": -400.0,
+          "upper": 400.0,
+          "effective_lower": -400.0,
+          "effective_upper": 400.0,
+          "velocity": 250.0,
+          "provenance": {
+            "Pose": {
+              "origin": "Mapped",
+              "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+            }
+          }
+        },
+        {
+          "id": "J5",
+          "type": "Revolute",
+          "parent": "Link4",
+          "child": "Link5",
+          "position": [
+            1.27,
+            0.0,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lower": -125.0,
+          "upper": 120.0,
+          "effective_lower": -125.0,
+          "effective_upper": 120.0,
+          "velocity": 250.0,
+          "provenance": {
+            "Pose": {
+              "origin": "Mapped",
+              "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+            }
+          }
+        },
+        {
+          "id": "J6",
+          "type": "Revolute",
+          "parent": "Link5",
+          "child": "Link6",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "lower": -400.0,
+          "upper": 400.0,
+          "effective_lower": -400.0,
+          "effective_upper": 400.0,
+          "velocity": 360.0,
+          "provenance": {
+            "Pose": {
+              "origin": null,
+              "source": null
+            }
+          }
+        }
+      ],
+      "frames": [
+        {
+          "id": "Flange",
+          "parent": "Link6",
+          "position": [
+            0.135,
+            0.0,
+            0.0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_load": 40.0
+        }
+      ],
+      "drive_units": [
+        {
+          "name": "J1",
+          "function": "Rotation motion",
+          "drive_type": "AC motor with gearbox",
+          "components": [],
+          "ranges": [
+            {
+              "quantity": "Position",
+              "lower": -180.0,
+              "upper": 180.0,
+              "effective_lower": -180.0,
+              "effective_upper": 180.0,
+              "unit": "deg",
+              "condition": null
+            },
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 175.0,
+              "effective_lower": null,
+              "effective_upper": 175.0,
+              "unit": "deg/s",
+              "condition": null
+            }
+          ],
+          "motion": {
+            "type": "Revolute",
+            "parent": "Base",
+            "child": "Link1",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": "Mapped",
+                "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+              }
+            }
+          }
+        },
+        {
+          "name": "J2",
+          "function": "Arm motion",
+          "drive_type": "AC motor with gearbox",
+          "components": [],
+          "ranges": [
+            {
+              "quantity": "Position",
+              "lower": -90.0,
+              "upper": 150.0,
+              "effective_lower": -90.0,
+              "effective_upper": 150.0,
+              "unit": "deg",
+              "condition": null
+            },
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 175.0,
+              "effective_lower": null,
+              "effective_upper": 175.0,
+              "unit": "deg/s",
+              "condition": null
+            }
+          ],
+          "motion": {
+            "type": "Revolute",
+            "parent": "Link1",
+            "child": "Link2",
+            "position": [
+              0.175,
+              0.0,
+              0.495
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": "Mapped",
+                "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+              }
+            }
+          }
+        },
+        {
+          "name": "J3",
+          "function": "Arm motion",
+          "drive_type": "AC motor with gearbox",
+          "components": [],
+          "ranges": [
+            {
+              "quantity": "Position",
+              "lower": -180.0,
+              "upper": 75.0,
+              "effective_lower": -180.0,
+              "effective_upper": 75.0,
+              "unit": "deg",
+              "condition": null
+            },
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 175.0,
+              "effective_lower": null,
+              "effective_upper": 175.0,
+              "unit": "deg/s",
+              "condition": null
+            }
+          ],
+          "motion": {
+            "type": "Revolute",
+            "parent": "Link2",
+            "child": "Link3",
+            "position": [
+              0.0,
+              0.0,
+              1.095
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": "Mapped",
+                "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+              }
+            }
+          }
+        },
+        {
+          "name": "J4",
+          "function": "Rotation motion",
+          "drive_type": "AC motor with gearbox",
+          "components": [],
+          "ranges": [
+            {
+              "quantity": "Position",
+              "lower": -400.0,
+              "upper": 400.0,
+              "effective_lower": -400.0,
+              "effective_upper": 400.0,
+              "unit": "deg",
+              "condition": "Default"
+            },
+            {
+              "quantity": "Position",
+              "lower": -72360.0,
+              "upper": 72360.0,
+              "effective_lower": -72360.0,
+              "effective_upper": 72360.0,
+              "unit": "deg",
+              "condition": "Maximum, after changing parameter values in the software"
+            },
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 250.0,
+              "effective_lower": null,
+              "effective_upper": 250.0,
+              "unit": "deg/s",
+              "condition": null
+            }
+          ],
+          "motion": {
+            "type": "Revolute",
+            "parent": "Link3",
+            "child": "Link4",
+            "position": [
+              0.0,
+              0.0,
+              0.175
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": "Mapped",
+                "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+              }
+            }
+          }
+        },
+        {
+          "name": "J5",
+          "function": "Bend motion",
+          "drive_type": "AC motor with gearbox",
+          "components": [],
+          "ranges": [
+            {
+              "quantity": "Position",
+              "lower": -125.0,
+              "upper": 120.0,
+              "effective_lower": -125.0,
+              "effective_upper": 120.0,
+              "unit": "deg",
+              "condition": null
+            },
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 250.0,
+              "effective_lower": null,
+              "effective_upper": 250.0,
+              "unit": "deg/s",
+              "condition": null
+            }
+          ],
+          "motion": {
+            "type": "Revolute",
+            "parent": "Link4",
+            "child": "Link5",
+            "position": [
+              1.27,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": "Mapped",
+                "source": "ABB Product specification IRB 4600 3HAC032885 p16, dimensions (175, 495, 1095, 175, 1270 mm)"
+              }
+            }
+          }
+        },
+        {
+          "name": "J6",
+          "function": "Turn motion",
+          "drive_type": "AC motor with gearbox",
+          "components": [],
+          "ranges": [
+            {
+              "quantity": "Position",
+              "lower": -400.0,
+              "upper": 400.0,
+              "effective_lower": -400.0,
+              "effective_upper": 400.0,
+              "unit": "deg",
+              "condition": "Default"
+            },
+            {
+              "quantity": "Position",
+              "lower": -86760.0,
+              "upper": 86760.0,
+              "effective_lower": -86760.0,
+              "effective_upper": 86760.0,
+              "unit": "deg",
+              "condition": "Maximum, after changing parameter values in the software"
+            },
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 360.0,
+              "effective_lower": null,
+              "effective_upper": 360.0,
+              "unit": "deg/s",
+              "condition": null
+            }
+          ],
+          "motion": {
+            "type": "Revolute",
+            "parent": "Link5",
+            "child": "Link6",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": null,
+                "source": null
+              }
+            }
+          }
+        }
+      ],
+      "material_flow": {},
+      "electrical": {
+        "PowerSupply": {
+          "SupplyType": null,
+          "RatedVoltage": null,
+          "RatedCurrent": null,
+          "Frequency": null
+        },
+        "PowerConsumption": {
+          "RatedPower": 1.62,
+          "StandbyPower": 0.24
+        },
+        "Battery": {
+          "BatteryType": null,
+          "Capacity": null,
+          "ChargingTime": null,
+          "OperatingTime": null
+        }
+      },
+      "metadata": {
+        "creator": null,
+        "created_date": "2026-12-11",
+        "modified_date": null,
+        "version": "1.0.0",
+        "change_reason": "Reference instance written by hand for the Robot template",
+        "change_log": [],
+        "change_trigger": [],
+        "up_axis": "+Z",
+        "front_axis": "+X",
+        "handedness": "Right"
+      }
+    },
+    "Transport_01": {
+      "id": "Transport_01",
+      "category": "Transport",
+      "manufacturer": "Mobile Industrial Robots A/S",
+      "model": "MiR250",
+      "role": null,
+      "reference_point": "Centre of the footprint on the floor",
+      "mounting_type": "Movable",
+      "base_link": "Base",
+      "weight": 94.0,
+      "mount": {
+        "type": "Planar",
+        "mounted_on": [
+          [
+            "Submodel",
+            "https://www.smart-factory.kr/ids/sm/Layout_01/Layout"
+          ],
+          [
+            "SubmodelElementList",
+            "Structures"
+          ],
+          [
+            "SubmodelElementCollection",
+            "0"
+          ]
+        ],
+        "max_velocity": 2.0,
+        "effective_region": [
+          {
+            "type": "Box",
+            "size": [
+              6.0,
+              6.0,
+              0.0
+            ],
+            "relative_to": "World",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "bounding_box": {
+        "type": "Box",
+        "size": [
+          0.8,
+          0.58,
+          0.3
+        ],
+        "relative_to": "Unit",
+        "position": [
+          0.0,
+          0.0,
+          0.15
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "visuals": [
+        {
+          "id": "Base_Visual",
+          "link": "Base",
+          "type": "Box",
+          "size": [
+            0.810594,
+            0.590594,
+            0.41605
+          ],
+          "position": [
+            0.0,
+            0.0,
+            0.204036
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "color": null,
+          "mass": null,
+          "mesh": null,
+          "provenance": {
+            "Shape": {
+              "origin": "Inferred",
+              "source": "MiR250 1.0.stp, bounding box of the whole assembly (step_boxes.py)"
+            },
+            "Pose": {
+              "origin": "Inferred",
+              "source": "MiR250 1.0.stp, bounding box of the whole assembly (step_boxes.py)"
+            }
+          }
+        }
+      ],
+      "joints": [],
+      "frames": [
+        {
+          "id": "LoadSurface",
+          "parent": "Base",
+          "position": [
+            0.0,
+            0.0,
+            0.3
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_load": 250.0
+        }
+      ],
+      "drive_units": [
+        {
+          "name": "Drive",
+          "function": "Travel on the floor",
+          "drive_type": "DifferentialDrive",
+          "components": [
+            {
+              "name": "Drive wheel",
+              "type": "Wheel, diameter 200 mm",
+              "count": null
+            },
+            {
+              "name": "Caster wheel",
+              "type": "Wheel, diameter 125 mm",
+              "count": null
+            }
+          ],
+          "ranges": [
+            {
+              "quantity": "Velocity",
+              "lower": null,
+              "upper": 2.0,
+              "effective_lower": null,
+              "effective_upper": 2.0,
+              "unit": "m/s",
+              "condition": "With maximum payload on a flat surface"
+            },
+            {
+              "quantity": "PositionX",
+              "lower": null,
+              "upper": null,
+              "effective_lower": -3.0,
+              "effective_upper": 3.0,
+              "unit": "m",
+              "condition": null
+            },
+            {
+              "quantity": "PositionY",
+              "lower": null,
+              "upper": null,
+              "effective_lower": -3.0,
+              "effective_upper": 3.0,
+              "unit": "m",
+              "condition": null
+            },
+            {
+              "quantity": "Operational corridor width",
+              "lower": 1.45,
+              "upper": null,
+              "effective_lower": 1.45,
+              "effective_upper": null,
+              "unit": "m",
+              "condition": "Standard settings"
+            },
+            {
+              "quantity": "Operational corridor width for a 90 degree turn",
+              "lower": 1.5,
+              "upper": null,
+              "effective_lower": 1.5,
+              "effective_upper": null,
+              "unit": "m",
+              "condition": "Standard settings"
+            },
+            {
+              "quantity": "Operational corridor width for a U-turn",
+              "lower": 1.6,
+              "upper": null,
+              "effective_lower": 1.6,
+              "effective_upper": null,
+              "unit": "m",
+              "condition": "Standard settings"
+            },
+            {
+              "quantity": "Operational width for pivoting",
+              "lower": 1.8,
+              "upper": null,
+              "effective_lower": 1.8,
+              "effective_upper": null,
+              "unit": "m",
+              "condition": "Standard settings"
+            },
+            {
+              "quantity": "Operational doorway width",
+              "lower": 1.5,
+              "upper": null,
+              "effective_lower": 1.5,
+              "effective_upper": null,
+              "unit": "m",
+              "condition": "Standard settings"
+            },
+            {
+              "quantity": "Incline",
+              "lower": null,
+              "upper": 5.0,
+              "effective_lower": null,
+              "effective_upper": 5.0,
+              "unit": "%",
+              "condition": "At 0.5 m/s"
+            }
+          ],
+          "motion": {
+            "type": "Planar",
+            "parent": null,
+            "child": "Base",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "provenance": {
+              "Pose": {
+                "origin": null,
+                "source": null
+              }
+            }
+          }
+        }
+      ],
+      "material_flow": {
+        "Load": {
+          "frame": "LoadSurface",
+          "max_size": null,
+          "materials": []
+        },
+        "Unload": {
+          "frame": "LoadSurface",
+          "max_size": null,
+          "materials": []
+        }
+      },
+      "electrical": {
+        "PowerSupply": {
+          "SupplyType": "Battery",
+          "RatedVoltage": 47.7,
+          "RatedCurrent": null,
+          "Frequency": null
+        },
+        "PowerConsumption": {
+          "RatedPower": null,
+          "StandbyPower": null
+        },
+        "Battery": {
+          "BatteryType": "Lithium-ion",
+          "Capacity": 1.63,
+          "ChargingTime": 0.8666666666666667,
+          "OperatingTime": 13.0
+        }
+      },
+      "metadata": {
+        "creator": null,
+        "created_date": "2026-12-11",
+        "modified_date": null,
+        "version": "1.0.0",
+        "change_reason": "Reference instance written by hand for the Transport template",
+        "change_log": [],
+        "change_trigger": [],
+        "up_axis": "+Z",
+        "front_axis": "+X",
+        "handedness": "Right"
+      }
+    }
+  }
+}

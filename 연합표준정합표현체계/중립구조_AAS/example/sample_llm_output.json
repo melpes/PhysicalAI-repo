@@ -1,0 +1,517 @@
+{
+ "records": [
+  {
+   "path": "Identification/ResourceCategory",
+   "value": "Robot",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 11,
+    "element": "table",
+    "locator": "Robot family"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Identification/Manufacturer",
+   "value": "ABB",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 11,
+    "element": "table",
+    "locator": "Robot family"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Identification/Model",
+   "value": "IRB 4600-40/2.55",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 15,
+    "element": "table",
+    "locator": "Robot variants table"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/ReferencePoint",
+   "value": "Centre of axis 1 on the mounting surface",
+   "unit": null,
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 16,
+    "element": "figure",
+    "locator": "Dimensions figure"
+   },
+   "reasoning": "Dimensions in the figure are given from the axis 1 centre line and the base plane",
+   "rule": "I3",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/InstallationConditions/MountingType",
+   "value": "Fixed",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 21,
+    "element": "table",
+    "locator": "Mounting positions"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/InstallationConditions/BaseLink",
+   "value": "Base",
+   "unit": null,
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Name chosen for the fixed base body",
+   "rule": "A1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/InstallationConditions/Weight",
+   "value": 465,
+   "unit": "kg",
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 21,
+    "element": "table",
+    "locator": "Weight, robot"
+   },
+   "reasoning": null,
+   "rule": "M2",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/Links[0]/LinkId",
+   "value": "Base",
+   "unit": null,
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Name chosen for the fixed base body",
+   "rule": "A1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/Links[1]/LinkId",
+   "value": "Link1",
+   "unit": null,
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Name chosen for the body moved by axis 1",
+   "rule": "A1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/Frames[0]/FrameId",
+   "value": "ToolFlange",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 59,
+    "element": "table",
+    "locator": "Tool flange"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/Frames[0]/MaxLoad",
+   "value": 40,
+   "unit": "kg",
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 15,
+    "element": "table",
+    "locator": "Robot variants table, Handling capacity"
+   },
+   "reasoning": null,
+   "rule": "M3",
+   "alternatives": null,
+   "check": "Matches the 40 in the variant name IRB 4600-40/2.55"
+  },
+  {
+   "path": "DriveUnits[0]/DriveUnitName",
+   "value": "Axis 1",
+   "unit": null,
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 62,
+    "element": "table",
+    "locator": "Range of movement table"
+   },
+   "reasoning": "Each row of the range of movement table is one drive unit",
+   "rule": "I5",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Function",
+   "value": "Rotation motion",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 62,
+    "element": "table",
+    "locator": "Type of motion"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/OperatingRanges[0]/QuantityName",
+   "value": "Position",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 62,
+    "element": "table",
+    "locator": "Range of movement table"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/OperatingRanges[0]/BasicRange",
+   "value": {
+    "min": -180,
+    "max": 180
+   },
+   "unit": "deg",
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 62,
+    "element": "table",
+    "locator": "Range of movement table"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/OperatingRanges[1]/QuantityName",
+   "value": "Velocity",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 65,
+    "element": "table",
+    "locator": "Maximum axis speed"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/OperatingRanges[1]/BasicRange",
+   "value": {
+    "min": null,
+    "max": 175
+   },
+   "unit": "deg/s",
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 65,
+    "element": "table",
+    "locator": "Maximum axis speed"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/MotionType",
+   "value": "Revolute",
+   "unit": null,
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 62,
+    "element": "table",
+    "locator": "Type of motion"
+   },
+   "reasoning": "Rotation motion with a range in degrees",
+   "rule": "I3",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/ParentLink",
+   "value": "Base",
+   "unit": null,
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Axis 1 turns the first body on the base",
+   "rule": "A1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/ChildLink",
+   "value": "Link1",
+   "unit": null,
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Axis 1 turns the first body on the base",
+   "rule": "A1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/Pose/RelativeTo",
+   "value": "Base",
+   "unit": null,
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 16,
+    "element": "figure",
+    "locator": "Dimensions figure"
+   },
+   "reasoning": "Axis 1 is on the base",
+   "rule": "I3",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/Pose/Position",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "unit": "mm",
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 16,
+    "element": "figure",
+    "locator": "Dimensions figure"
+   },
+   "reasoning": "Axis 1 passes through the unit origin",
+   "rule": "I2",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/Pose/Orientation",
+   "value": {
+    "type": "RollPitchYaw",
+    "values": [
+     0,
+     0,
+     0
+    ]
+   },
+   "unit": "deg",
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Axis frame aligned with the base",
+   "rule": "A2",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/Motion/Axis",
+   "value": [
+    0,
+    0,
+    1
+   ],
+   "unit": null,
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 14,
+    "element": "figure",
+    "locator": "Manipulator axes figure"
+   },
+   "reasoning": "Axis 1 is vertical",
+   "rule": "I3",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "ElectricalCharacteristics/PowerConsumption/RatedPower",
+   "value": 1.62,
+   "unit": "kW",
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 15,
+    "element": "table",
+    "locator": "Power consumption at max speed"
+   },
+   "reasoning": "Of the three stated values, the ISO cube value at maximum velocity is taken as power in operation",
+   "rule": "I4",
+   "alternatives": "0.65 kW (brakes disengaged) and 0.24 kW (brakes engaged) describe standstill",
+   "check": null
+  },
+  {
+   "path": "ElectricalCharacteristics/PowerConsumption/StandbyPower",
+   "value": 0.24,
+   "unit": "kW",
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 15,
+    "element": "table",
+    "locator": "Robot in calibration position, brakes engaged"
+   },
+   "reasoning": "Standstill with brakes engaged is taken as idle",
+   "rule": "I4",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Capability/PositionRepeatability",
+   "value": 0.06,
+   "unit": "mm",
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 64,
+    "element": "table",
+    "locator": "Pose repeatability"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/DriveType",
+   "value": "AC motor",
+   "unit": null,
+   "origin": "Inferred",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 61,
+    "element": "table",
+    "locator": "Maintenance"
+   },
+   "reasoning": null,
+   "rule": "I3",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[0]/OperatingRanges[0]/EffectiveRange",
+   "value": {
+    "min": -180,
+    "max": 180
+   },
+   "unit": "deg",
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "same as basic",
+   "rule": "A1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "DriveUnits[2]/DriveUnitName",
+   "value": "Axis 3",
+   "unit": null,
+   "origin": "Mapped",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 62,
+    "element": "table",
+    "locator": "Range of movement table"
+   },
+   "reasoning": null,
+   "rule": "M1",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/Links[1]/Mass",
+   "value": 80,
+   "unit": "kg",
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Rough share of the total weight",
+   "rule": "A3",
+   "alternatives": null,
+   "check": null
+  }
+ ],
+ "not_found": [
+  {
+   "path": "Appearance/Links[i]/Collision",
+   "note": "Needs CAD or an outline drawing of each body"
+  },
+  {
+   "path": "ElectricalCharacteristics/PowerSupply",
+   "note": "Given in the controller specification"
+  }
+ ],
+ "conflicts": [
+  {
+   "path": "Identification/Model",
+   "note": "sample entry: none found"
+  }
+ ],
+ "understanding": [
+  {
+   "aspect": "종류",
+   "statement": "6축 다관절 산업용 로봇",
+   "source": {
+    "document": "3HAC032885-001",
+    "page": 11,
+    "element": "text",
+    "locator": "Robot family"
+   }
+  },
+  {
+   "aspect": "공정",
+   "statement": null,
+   "source": null
+  }
+ ]
+}

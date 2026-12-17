@@ -1,0 +1,63 @@
+{
+ "records": [
+  {
+   "path": "Appearance/Links[0]/Collision/Shape/ShapeType",
+   "value": "Box",
+   "unit": null,
+   "rule": "I3",
+   "origin": "Inferred",
+   "source": {
+    "document": "sample.stp",
+    "page": null,
+    "element": "figure",
+    "locator": "part Base"
+   },
+   "reasoning": "Bounding box of the part",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/Links[0]/Collision/Shape/Size",
+   "value": [
+    676,
+    600,
+    300
+   ],
+   "unit": "mm",
+   "rule": "I1",
+   "origin": "Inferred",
+   "source": {
+    "document": "sample.stp",
+    "page": null,
+    "element": "figure",
+    "locator": "part Base"
+   },
+   "reasoning": "max minus min of the part extent",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Appearance/InstallationConditions/Weight",
+   "value": 460,
+   "unit": "kg",
+   "rule": "M2",
+   "origin": "Mapped",
+   "source": {
+    "document": "sample.stp",
+    "page": null,
+    "element": "text",
+    "locator": "x"
+   },
+   "reasoning": null,
+   "alternatives": null,
+   "check": null
+  }
+ ],
+ "not_found": [],
+ "conflicts": [
+  {
+   "path": "Appearance/InstallationConditions/Weight",
+   "note": "460 kg in the second source, 465 kg already filled"
+  }
+ ]
+}

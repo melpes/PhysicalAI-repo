@@ -1,0 +1,228 @@
+{
+ "records": [
+  {
+   "path": "ReferencePoint",
+   "value": "Corner of the moulding hall floor where x0 = 0 and z0 = 0 in the source",
+   "unit": null,
+   "rule": "I3",
+   "origin": "Inferred",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "hall('성형동', ..., 0, 0, 40, HM)"
+   },
+   "reasoning": "The first hall starts at 0, 0",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[0]/ZoneId",
+   "value": "성형동",
+   "unit": null,
+   "rule": "M2",
+   "origin": "Mapped",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "hall('성형동', ..., 0, 0, 40, HM)"
+   },
+   "reasoning": null,
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[0]/Boundary/Shape/ShapeType",
+   "value": "Box",
+   "unit": null,
+   "rule": "I3",
+   "origin": "Inferred",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "function hall(name, desc, x0, z0, w, d)"
+   },
+   "reasoning": "A hall is given by a corner, a width and a depth",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[0]/Boundary/Shape/Size",
+   "value": [
+    40,
+    34,
+    0
+   ],
+   "unit": null,
+   "rule": "I2",
+   "origin": "Inferred",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "hall('성형동', ..., 0, 0, 40, HM); const HM = 34"
+   },
+   "reasoning": "w = 40 along x, d = HM = 34 along the source z axis, which becomes y; no height is given",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[0]/Boundary/Pose/RelativeTo",
+   "value": "World",
+   "unit": null,
+   "rule": "A2",
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Positions of the space refer to the origin",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[0]/Boundary/Pose/Position",
+   "value": [
+    20,
+    17,
+    0
+   ],
+   "unit": null,
+   "rule": "I1",
+   "origin": "Inferred",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "hall('성형동', ..., 0, 0, 40, HM)"
+   },
+   "reasoning": "Centre = corner + half of width and depth",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[0]/Boundary/Pose/Orientation",
+   "value": {
+    "type": "RollPitchYaw",
+    "values": [
+     0,
+     0,
+     0
+    ]
+   },
+   "unit": "deg",
+   "rule": "A2",
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "Halls are axis aligned",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Zones[1]/ZoneId",
+   "value": "주조동",
+   "unit": null,
+   "rule": "M2",
+   "origin": "Mapped",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "hall('주조동', ..., 46, 0, 24, HM)"
+   },
+   "reasoning": null,
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Aisles[0]/AisleId",
+   "value": "Aisle_01",
+   "unit": null,
+   "rule": "A1",
+   "origin": "Assumed",
+   "source": null,
+   "reasoning": "The source gives no names to aisles",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Aisles[0]/Segments[0]/Start",
+   "value": [
+    10.5,
+    3,
+    0
+   ],
+   "unit": null,
+   "rule": "I2",
+   "origin": "Inferred",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "aisle(10.5, 3, 10.5, 30)"
+   },
+   "reasoning": "x1, z1 of the source become x, y",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Aisles[0]/Segments[0]/End",
+   "value": [
+    10.5,
+    30,
+    0
+   ],
+   "unit": null,
+   "rule": "I2",
+   "origin": "Inferred",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "aisle(10.5, 3, 10.5, 30)"
+   },
+   "reasoning": "x2, z2 of the source become x, y",
+   "alternatives": null,
+   "check": null
+  },
+  {
+   "path": "Placements[0]/UnitCode",
+   "value": "DC_01",
+   "unit": null,
+   "rule": "M2",
+   "origin": "Mapped",
+   "source": {
+    "document": "viewer.html",
+    "page": null,
+    "element": "code",
+    "locator": "CTS"
+   },
+   "reasoning": null,
+   "alternatives": null,
+   "check": null
+  }
+ ],
+ "not_found": [
+  {
+   "path": "Structures[i]",
+   "note": "The source draws hall floors but gives no thickness"
+  }
+ ],
+ "conflicts": [
+  {
+   "path": "Zones[i]/Boundary/Shape/Size",
+   "note": "The source states that dimensions differ from the real factory; no unit of length is written"
+  }
+ ],
+ "reading": [
+  {
+   "part": "viewer.html, script m-app",
+   "read": true,
+   "reason": "Holds the hall and aisle definitions of the factory"
+  },
+  {
+   "part": "viewer.html, script m-core",
+   "read": false,
+   "reason": "Three.js library"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "type": "object",
+ "required": [
+  "reading",
+  "understanding",
+  "records",
+  "not_found",
+  "conflicts"
+ ],
+ "properties": {
+  "reading": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "part",
+     "read",
+     "reason"
+    ],
+    "properties": {
+     "part": {
+      "type": "string"
+     },
+     "read": {
+      "type": "boolean"
+     },
+     "reason": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "understanding": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "aspect",
+     "statement",
+     "source"
+    ],
+    "properties": {
+     "aspect": {
+      "enum": [
+       "종류",
+       "기능",
+       "움직임",
+       "객체",
+       "환경",
+       "공정"
+      ]
+     },
+     "statement": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "description": "Mapped 와 Inferred 에서 필수",
+      "properties": {
+       "document": {
+        "type": "string"
+       },
+       "page": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "element": {
+        "enum": [
+         "table",
+         "text",
+         "figure",
+         "code"
+        ]
+       },
+       "locator": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "value",
+     "unit",
+     "rule",
+     "origin",
+     "source",
+     "reasoning",
+     "alternatives",
+     "check"
+    ],
+    "properties": {
+     "path": {
+      "type": "string",
+      "description": "채울 구조의 경로. [i] 는 실제 번호로 바꾼다"
+     },
+     "value": {
+      "description": "항목의 종류에 맞는 값"
+     },
+     "unit": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "근거 자료의 단위. 단위가 없는 값이면 null"
+     },
+     "rule": {
+      "enum": [
+       "M1",
+       "M2",
+       "M3",
+       "I1",
+       "I2",
+       "I3",
+       "I4",
+       "I5",
+       "A1",
+       "A2",
+       "A3"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "Mapped",
+       "Inferred",
+       "Assumed"
+      ],
+      "description": "rule 의 첫 글자가 M 이면 Mapped, I 이면 Inferred, A 이면 Assumed"
+     },
+     "source": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "description": "Mapped 와 Inferred 에서 필수",
+      "properties": {
+       "document": {
+        "type": "string"
+       },
+       "page": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "element": {
+        "enum": [
+         "table",
+         "text",
+         "figure",
+         "code"
+        ]
+       },
+       "locator": {
+        "type": "string"
+       }
+      }
+     },
+     "reasoning": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Inferred 와 Assumed 에서 필수. 어떤 값으로 무엇을 했는지"
+     },
+     "alternatives": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "규칙 I4 에서 필수. 버린 후보와 이유"
+     },
+     "check": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "맞춰 본 내용과 결과"
+     }
+    }
+   }
+  },
+  "not_found": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "note"
+    ],
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "conflicts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "note"
+    ],
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}
